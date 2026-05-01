@@ -1,4 +1,27 @@
-### Group #6
-### Sumedh Tuttagunta, Andrew Tran, Tuan Do
+# MindfulAI
 
-At MindfulAI, we aim to deliver professional grade psychological support at affordability and scale. We are developing a global mental health companion powered by AI, delivered at scale to support people in managing mental wellness. This AI powered mental health companion will incorporate evidence-based techniques from CBT and support for crisis intervention. It will also enable users to monitor their mental wellness over time. Our main goals are to close the global treatment gap for mental health by providing access to mental health support for people with no current access, to support traditional therapists as a useful companion in between sessions, to act as a gateway for those afraid of traditional therapy, and to deliver AI powered mental health support that is built with strong ethical considerations, that is clinically validated, and that securely protects user privacy.
+## Group #6
+
+Sumedh Tuttagunta, Andrew Tran, Tuan Do
+
+## Project Links
+
+PDF Report: [Add PDF link here]
+
+MP4 Presentation: [Add MP4 link here]
+
+YouTube Presentation: [Add YouTube link here]
+
+## Project Overview
+
+MindfulAI is an AI-powered mental health support company designed to provide accessible, private, and evidence-based mental wellness tools. The platform helps users with emotional check-ins, CBT-based exercises, wellness tracking, guided reflection, and crisis escalation. MindfulAI is designed to support mental wellness, but it is not a replacement for licensed therapists, doctors, emergency services, or crisis counselors.
+
+The purpose of MindfulAI is to reduce barriers to mental health support while protecting users from the ethical risks that can come with AI systems. These risks include harmful advice, privacy violations, misleading claims, unhealthy dependency, biased performance, and lack of human oversight. Our company treats ethics as part of the business plan from the beginning, not as something added after the product is already built.
+
+## Required Project Sections
+
+1. Ethical Business Plan
+2. Cultural Policy
+3. Ethics Policy
+4. YouTube Presentation
+5. References
