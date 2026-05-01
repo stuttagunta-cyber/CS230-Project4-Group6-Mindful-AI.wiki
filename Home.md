@@ -1,1 +1,27 @@
-Welcome to the CS230-Project4-Group6-Mindful-AI wiki!
+# MindfulAI
+
+## Group #6
+
+Sumedh Tuttagunta, Andrew Tran, Tuan Do
+
+## Project Links
+
+PDF Report: [Add PDF link here]
+
+MP4 Presentation: [Add MP4 link here]
+
+YouTube Presentation: [Add YouTube link here]
+
+## Project Overview
+
+MindfulAI is an AI-powered mental health support company designed to provide accessible, private, and evidence-based mental wellness tools. The platform helps users with emotional check-ins, CBT-based exercises, wellness tracking, guided reflection, and crisis escalation. MindfulAI is designed to support mental wellness, but it is not a replacement for licensed therapists, doctors, emergency services, or crisis counselors.
+
+The purpose of MindfulAI is to reduce barriers to mental health support while protecting users from the ethical risks that can come with AI systems. These risks include harmful advice, privacy violations, misleading claims, unhealthy dependency, biased performance, and lack of human oversight. Our company treats ethics as part of the business plan from the beginning, not as something added after the product is already built.
+
+## Required Project Sections
+
+1. Ethical Business Plan
+2. Cultural Policy
+3. Ethics Policy
+4. YouTube Presentation
+5. References
