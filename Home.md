@@ -6,7 +6,8 @@ Sumedh Tuttagunta, Andrew Tran, Tuan Do
 
 ## Project Links
 
-PDF Report: [PDF](https://github.com/stuttagunta-cyber/CS230-Project4-Group6-Mindful-AI/blob/main/DRAFT%20(5).pdf)
+PDF Report: [PDF](https://github.com/stuttagunta-cyber/CS230-Project4-Group6-Mindful-AI/blob/main/MindfulAI%20Final%20Report.pdf)
+
 
 MP4 Presentation: [Add MP4 link here]
 
